@@ -15,9 +15,9 @@ export default function About() {
           <div className="absolute bottom-0 left-0 w-96 h-96 bg-white/5 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2" />
           
           <div className="container mx-auto px-4 text-center relative z-10">
-            <h1 className="font-display text-5xl md:text-6xl font-bold mb-6">О нашем садике</h1>
-            <p className="text-xl max-w-2xl mx-auto text-white/90">
-              Место, где каждый ребенок чувствует себя как дома
+            <h1 className="font-display text-5xl md:text-6xl font-bold mb-6">Brilliant Kids — детский сад нового поколения в Highvill Astana</h1>
+            <p className="text-xl max-w-3xl mx-auto text-white/90">
+              Brilliant Kids — это современный детский сад, где гармонично сочетаются забота, безопасность и эффективное развитие ребёнка. Мы создали пространство, в котором дети растут счастливыми, уверенными в себе и любознательными.
             </p>
           </div>
         </section>
@@ -25,18 +25,18 @@ export default function About() {
         {/* Content */}
         <section className="py-20">
           <div className="container mx-auto px-4">
-            <div className="flex flex-col md:flex-row gap-16 items-center">
+            <div className="flex flex-col md:flex-row gap-16 items-start">
               <motion.div 
                 initial={{ opacity: 0, x: -50 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
-                className="w-full md:w-1/2 relative"
+                className="w-full md:w-1/2 relative sticky top-24"
               >
                 <div className="relative rounded-[2rem] overflow-hidden shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500">
                   <img src="/images/photo6.jpeg" alt="Caregivers" className="w-full h-auto" />
                 </div>
-                <div className="absolute -bottom-10 -right-10 bg-white p-6 rounded-2xl shadow-xl max-w-xs hidden md:block">
-                  <p className="font-display text-primary text-xl font-bold">"Мы любим детей!"</p>
+                <div className="absolute -bottom-10 -right-10 bg-white p-6 rounded-2xl shadow-xl max-w-xs hidden md:block border border-primary/10">
+                  <p className="font-display text-primary text-xl font-bold">Наш детский сад расположен в Highvill Astana — одном из самых безопасных и чистых ЖК города.</p>
                 </div>
               </motion.div>
 
@@ -44,44 +44,72 @@ export default function About() {
                 initial={{ opacity: 0, x: 50 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
-                className="w-full md:w-1/2 space-y-8"
+                className="w-full md:w-1/2 space-y-12"
               >
-                <div>
-                  <h2 className="text-4xl font-bold font-display text-primary mb-6">
-                    О нас
+                <div className="space-y-6">
+                  <h2 className="text-4xl font-bold font-display text-primary">
+                    Что ждёт вашего ребёнка в Brilliant Kids
                   </h2>
-                  <div className="text-lg text-gray-700 leading-relaxed border-l-4 border-primary/20 pl-6 space-y-4">
-                    <p>
-                      Brilliant Kids — детский сад нового поколения, расположенный в самом безопасном и чистом ЖК города — Highvill Astana!
-                    </p>
-                    <p>
-                      Наших деток ждёт увлекательное и продуманное расписание:
-                    </p>
-                    <ul className="list-none space-y-2">
-                      <li>* 5-разовое сбалансированное питание 🍎</li>
-                      <li>* прогулки на свежем воздухе 2 раза в день 🌿</li>
-                      <li>* занятия музыкой и развитием логики 🎶🧠</li>
-                      <li>* английский язык с носителем языка 🇬🇧</li>
-                      <li>* обучение по Гарвардской методике, направленной на развитие мышления, самостоятельности и лидерских качеств ✨</li>
-                    </ul>
-                    <p>
-                      Brilliant Kids — это пространство, где дети растут счастливыми, уверенными и любознательными 💛
-                    </p>
-                    <p className="font-bold text-primary italic">
-                      Присоединяйтесь к нам 😉
-                    </p>
-                  </div>
+                  <p className="text-lg text-gray-700 leading-relaxed">
+                    Мы предлагаем продуманную программу развития, направленную на раскрытие потенциала каждого ребёнка:
+                  </p>
+                  <ul className="grid grid-cols-1 gap-4">
+                    {[
+                      { icon: "🍎", text: "5-разовое сбалансированное питание" },
+                      { icon: "🌿", text: "Прогулка на свежем воздухе 1 раз в день" },
+                      { icon: "🎶", text: "Музыкальные занятия и развитие логического мышления" },
+                      { icon: "🧠", text: "Развивающие занятия и подготовка к школе" },
+                      { icon: "🇬🇧", text: "Английский язык с носителем языка" },
+                      { icon: "🌍", text: "Обучение на трёх языках: казахском, русском и английском" },
+                      { icon: "✨", text: "Обучение по «Гарвардской методике», направленной на развитие мышления, самостоятельности, эмоционального интеллекта и лидерских качеств" },
+                    ].map((item, idx) => (
+                      <li key={idx} className="flex items-start gap-3 bg-secondary/10 p-4 rounded-xl border border-primary/5">
+                        <span className="text-2xl shrink-0">{item.icon}</span>
+                        <span className="text-lg text-gray-700">{item.text}</span>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  {["Индивидуальный подход", "Здоровое питание", "Безопасная среда", "Творческое развитие"].map((item) => (
-                    <div key={item} className="flex items-center gap-3 bg-secondary/20 p-4 rounded-xl">
-                      <div className="bg-primary/10 p-2 rounded-full">
-                         <Check className="w-5 h-5 text-primary" />
-                      </div>
-                      <span className="font-medium text-gray-800">{item}</span>
-                    </div>
-                  ))}
+                <div className="space-y-6">
+                  <h2 className="text-4xl font-bold font-display text-primary">
+                    Особенности Гарвардского подхода в Brilliant Kids
+                  </h2>
+                  <p className="text-lg text-gray-700 leading-relaxed">
+                    Мы делаем акцент на развитии личности ребёнка:
+                  </p>
+                  <ul className="space-y-3">
+                    {[
+                      "формирование критического и творческого мышления",
+                      "развитие уверенности и инициативности",
+                      "обучение через игру, диалог и исследование",
+                      "развитие коммуникативных и социальных навыков",
+                    ].map((item, idx) => (
+                      <li key={idx} className="flex items-center gap-3">
+                        <Check className="w-5 h-5 text-primary shrink-0" />
+                        <span className="text-lg text-gray-700">{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div className="bg-primary/5 p-8 rounded-[2rem] border border-primary/10 space-y-4">
+                  <h2 className="text-3xl font-bold font-display text-primary">Наша миссия</h2>
+                  <p className="text-lg text-gray-700 leading-relaxed">
+                    Мы помогаем детям раскрывать способности, формировать уверенность в себе, самостоятельность и любовь к обучению. В Brilliant Kids каждый ребёнок получает внимание, поддержку и комфортную среду для развития.
+                  </p>
+                </div>
+
+                <div className="text-center pt-8">
+                  <h3 className="text-2xl font-bold font-display text-primary mb-4">Приглашаем вас в Brilliant Kids</h3>
+                  <p className="text-lg text-gray-600 mb-8">
+                    Запишитесь на экскурсию и познакомьтесь с нашим детским садом лично. Мы с радостью покажем вам условия, программу и ответим на все вопросы.
+                  </p>
+                  <Link href="/contact">
+                    <Button size="lg" className="rounded-full px-12 py-6 text-xl shadow-xl hover-elevate">
+                      Записаться на экскурсию
+                    </Button>
+                  </Link>
                 </div>
               </motion.div>
             </div>
