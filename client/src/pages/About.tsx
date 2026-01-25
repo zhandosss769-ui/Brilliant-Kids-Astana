@@ -48,14 +48,29 @@ export default function About() {
               >
                 <div>
                   <h2 className="text-4xl font-bold font-display text-primary mb-6">
-                    Забота и опыт
+                    О нас
                   </h2>
-                  <p className="text-lg text-gray-700 leading-relaxed border-l-4 border-primary/20 pl-6">
-                    В нашем детском саду работают заботливые и опытные воспитатели ❤️
-                    <br /><br />
-                    Они умеют находить подход к каждому ребёнку, создают атмосферу уюта и безопасности, 
-                    помогают детям развиваться и радоваться каждому дню.
-                  </p>
+                  <div className="text-lg text-gray-700 leading-relaxed border-l-4 border-primary/20 pl-6 space-y-4">
+                    <p>
+                      Brilliant Kids — детский сад нового поколения, расположенный в самом безопасном и чистом ЖК города — Highvill Astana!
+                    </p>
+                    <p>
+                      Наших деток ждёт увлекательное и продуманное расписание:
+                    </p>
+                    <ul className="list-none space-y-2">
+                      <li>* 5-разовое сбалансированное питание 🍎</li>
+                      <li>* прогулки на свежем воздухе 2 раза в день 🌿</li>
+                      <li>* занятия музыкой и развитием логики 🎶🧠</li>
+                      <li>* английский язык с носителем языка 🇬🇧</li>
+                      <li>* обучение по Гарвардской методике, направленной на развитие мышления, самостоятельности и лидерских качеств ✨</li>
+                    </ul>
+                    <p>
+                      Brilliant Kids — это пространство, где дети растут счастливыми, уверенными и любознательными 💛
+                    </p>
+                    <p className="font-bold text-primary italic">
+                      Присоединяйтесь к нам 😉
+                    </p>
+                  </div>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
