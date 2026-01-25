@@ -36,7 +36,7 @@ export default function About() {
               >
                 <div className="space-y-6">
                   <div className="relative rounded-[2rem] overflow-hidden shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500">
-                    <img src="/images/new_programme.jpeg" alt="Programme Schedule" className="w-full h-auto" />
+                    <img src="/images/programme_updated_final.jpeg" alt="Programme Schedule" className="w-full h-auto" />
                   </div>
                   <div className="relative rounded-[2rem] overflow-hidden shadow-2xl -rotate-2 hover:rotate-0 transition-transform duration-500">
                     <img src="/images/programme_updated.jpeg" alt="Updated Programme Schedule" className="w-full h-auto" />
