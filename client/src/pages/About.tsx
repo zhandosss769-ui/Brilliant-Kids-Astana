@@ -70,7 +70,7 @@ export default function About() {
                     Физическая культура: <span className="text-[#ffd54f] font-bold">Вторник и Четверг</span>
                   </div>
                 </div>
-                <div className="absolute -bottom-24 left-0 right-0 bg-white p-6 rounded-2xl shadow-xl border border-primary/10 z-10 mx-auto max-w-xs text-center">
+                <div className="absolute -bottom-40 left-0 right-0 bg-white p-6 rounded-2xl shadow-xl border border-primary/10 z-10 mx-auto max-w-xs text-center">
                   <p className="font-display text-primary text-xl font-bold">Наш детский сад расположен в Highvill Astana — одном из самых безопасных и чистых ЖК города.</p>
                 </div>
               </motion.div>
