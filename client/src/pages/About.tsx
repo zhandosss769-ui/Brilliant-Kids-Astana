@@ -35,7 +35,7 @@ export default function About() {
                 className="w-full md:w-1/2 relative sticky top-24"
               >
                 <div className="relative rounded-[2rem] overflow-hidden shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500">
-                  <img src="/images/programme_updated_final.jpeg" alt="Programme Schedule" className="w-full h-auto" />
+                  <img src="/images/programme_final_v3.jpeg" alt="Programme Schedule" className="w-full h-auto" />
                 </div>
                 <div className="absolute -bottom-10 -right-10 bg-white p-6 rounded-2xl shadow-xl max-w-xs hidden md:block border border-primary/10">
                   <p className="font-display text-primary text-xl font-bold">Наш детский сад расположен в Highvill Astana — одном из самых безопасных и чистых ЖК города.</p>
