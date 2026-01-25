@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Программа дня</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0b4aa2, #0a2f6b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  background: #b3001b;
+  color: white;
+  width: 380px;
+  border-radius: 20px;
+  padding: 25px 20px 30px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.card h1 {
+  text-align: center;
+  margin: 0;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.card h2 {
+  text-align: center;
+  margin: 6px 0 20px;
+  font-size: 14px;
+  font-weight: normal;
+  opacity: 0.9;
+}
+
+.schedule {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(255,255,255,0.4);
+  padding-bottom: 6px;
+}
+
+.time {
+  background: white;
+  color: black;
+  font-weight: bold;
+  font-size: 13px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  min-width: 90px;
+  text-align: center;
+  margin-right: 10px;
+}
+
+.text {
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+.footer {
+  margin-top: 20px;
+  font-size: 13px;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.footer span {
+  color: #ffd54f;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h1>ПРОГРАММА</h1>
+  <h2>понедельник – пятница</h2>
+
+  <div class="schedule">
+    <div class="row">
+      <div class="time">08:00–09:00</div>
+      <div class="text">Утренний приём. Утренняя зарядка. Завтрак</div>
+    </div>
+
+    <div class="row">
+      <div class="time">09:00–10:00</div>
+      <div class="text">Обучающая деятельность (математика, язык и грамота, черчение, письмо)</div>
+    </div>
+
+    <div class="row">
+      <div class="time">10:00–10:10</div>
+      <div class="text">Витамины (фруктовая тарелка)</div>
+    </div>
+
+    <div class="row">
+      <div class="time">10:20–10:40</div>
+      <div class="text">Креативное искусство (ИЗО, сторитайм, рисование, лепка)</div>
+    </div>
+
+    <div class="row">
+      <div class="time">11:00–11:40</div>
+      <div class="text">Прогулка</div>
+    </div>
+
+    <div class="row">
+      <div class="time">12:00–13:00</div>
+      <div class="text">Обед</div>
+    </div>
+
+    <div class="row">
+      <div class="time">13:00–15:00</div>
+      <div class="text">Тихий час</div>
+    </div>
+
+    <div class="row">
+      <div class="time">15:00–15:15</div>
+      <div class="text">Полдник</div>
+    </div>
+
+    <div class="row">
+      <div class="time">15:30–16:00</div>
+      <div class="text">Дополнительные занятия (танцы, логопед, английский)</div>
+    </div>
+
+    <div class="row">
+      <div class="time">16:10–16:30</div>
+      <div class="text">Социально-эмоциональное развитие. Обретаем навыки самопознания и коммуникации</div>
+    </div>
+
+    <div class="row">
+      <div class="time">16:40–17:00</div>
+      <div class="text">Самостоятельная деятельность</div>
+    </div>
+
+    <div class="row">
+      <div class="time">17:00–17:20</div>
+      <div class="text">Ужин</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    Логопед-дефектолог: <span>Среда и Пятница</span><br>
+    Хореограф: <span>Понедельник и Среда</span><br>
+    Физическая культура: <span>Вторник и Четверг</span>
+  </div>
+</div>
+
+</body>
+</html>

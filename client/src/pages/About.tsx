@@ -34,8 +34,41 @@ export default function About() {
                 viewport={{ once: true }}
                 className="w-full md:w-1/2 relative sticky top-24"
               >
-                <div className="relative rounded-[2rem] overflow-hidden shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500">
-                  <img src="/images/programme_final_v3.jpeg" alt="Programme Schedule" className="w-full h-auto" />
+                <div className="card bg-[#b3001b] text-white rounded-[20px] p-[25px_20px_30px] shadow-[0_10px_25px_rgba(0,0,0,0.3)] w-full max-w-[380px] mx-auto">
+                  <h1 className="text-center m-0 text-2xl font-extrabold text-white">ПРОГРАММА</h1>
+                  <h2 className="text-center mt-[6px] mb-5 text-sm font-normal opacity-90 text-white">понедельник – пятница</h2>
+
+                  <div className="schedule flex flex-col gap-2.5">
+                    {[
+                      { time: "08:00–09:00", text: "Утренний приём. Утренняя зарядка. Завтрак" },
+                      { time: "09:00–10:00", text: "Обучающая деятельность (математика, язык и грамота, черчение, письмо)" },
+                      { time: "10:00–10:10", text: "Витамины (фруктовая тарелка)" },
+                      { time: "10:20–10:40", text: "Креативное искусство (ИЗО, сторитайм, рисование, лепка)" },
+                      { time: "11:00–11:40", text: "Прогулка" },
+                      { time: "12:00–13:00", text: "Обед" },
+                      { time: "13:00–15:00", text: "Тихий час" },
+                      { time: "15:00–15:15", text: "Полдник" },
+                      { time: "15:30–16:00", text: "Дополнительные занятия (танцы, логопед, английский)" },
+                      { time: "16:10–16:30", text: "Социально-эмоциональное развитие. Обретаем навыки самопознания и коммуникации" },
+                      { time: "16:40–17:00", text: "Самостоятельная деятельность" },
+                      { time: "17:00–17:20", text: "Ужин" },
+                    ].map((row, idx) => (
+                      <div key={idx} className="row flex items-center border-b border-white/40 pb-1.5 last:border-0">
+                        <div className="time bg-white text-black font-bold text-[13px] p-[6px_8px] rounded-md min-w-[90px] text-center mr-2.5">
+                          {row.time}
+                        </div>
+                        <div className="text text-[13px] leading-[1.3] text-white">
+                          {row.text}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+
+                  <div className="footer mt-5 text-[13px] text-center leading-[1.5] text-white">
+                    Логопед-дефектолог: <span className="text-[#ffd54f] font-bold">Среда и Пятница</span><br />
+                    Хореограф: <span className="text-[#ffd54f] font-bold">Понедельник и Среда</span><br />
+                    Физическая культура: <span className="text-[#ffd54f] font-bold">Вторник и Четверг</span>
+                  </div>
                 </div>
                 <div className="absolute -bottom-10 -right-10 bg-white p-6 rounded-2xl shadow-xl max-w-xs hidden md:block border border-primary/10">
                   <p className="font-display text-primary text-xl font-bold">Наш детский сад расположен в Highvill Astana — одном из самых безопасных и чистых ЖК города.</p>
