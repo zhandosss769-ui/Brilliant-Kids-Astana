@@ -5,8 +5,8 @@
 @tailwind utilities;
 
 :root {
-  --font-display: 'Architects Daughter', cursive;
-  --font-body: 'DM Sans', sans-serif;
+  --font-display: 'Times New Roman', Times, serif;
+  --font-body: 'Times New Roman', Times, serif;
 
   /* Burgundy Theme: #800020 */
   /* Converted to HSL: 345° 100% 25% */
@@ -16,9 +16,6 @@
 
   --card: 0 0% 100%;
   --card-foreground: 345 50% 15%;
-
-  --popover: 0 0% 100%;
-  --popover-foreground: 345 50% 15%;
 
   --primary: 345 100% 25%;
   --primary-foreground: 0 0% 100%;
@@ -39,18 +36,21 @@
   --input: 345 20% 90%;
   --ring: 345 100% 25%;
 
-  --radius: 1rem;
+  --radius: 0.5rem;
 }
 
 @layer base {
   * {
     @apply border-border;
+    font-family: "Times New Roman", Times, serif;
   }
   body {
-    @apply bg-background text-foreground antialiased font-body;
+    @apply bg-background text-foreground antialiased;
+    font-family: "Times New Roman", Times, serif;
   }
   h1, h2, h3, h4, h5, h6 {
-    @apply font-display text-primary;
+    @apply text-primary font-bold;
+    font-family: "Times New Roman", Times, serif;
   }
 }
 
