@@ -27,7 +27,7 @@ export default function Gallery() {
           <div className="container mx-auto px-4 text-center">
             <h1 className="font-display text-5xl md:text-6xl font-bold text-primary mb-6">Наша Галерея</h1>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              Взгляните на жизнь нашего садика изнутри. Каждый день у нас наполнен радостью и открытиями.
+              Взгляните на жизнь нашего детского сада изнутри. Каждый день здесь наполнен радостью, открытиями и теплом.
             </p>
           </div>
         </section>
