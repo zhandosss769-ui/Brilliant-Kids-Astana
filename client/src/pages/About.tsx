@@ -28,12 +28,7 @@ export default function About() {
         <section className="py-20">
           <div className="container mx-auto px-4">
             <div className="flex flex-col md:flex-row gap-16 items-start">
-              <motion.div 
-                initial={{ opacity: 0, x: -50 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                className="w-full md:w-1/2 relative"
-              >
+              <div className="w-full md:w-1/2 space-y-8">
                 <div className="card bg-[#b3001b] text-white rounded-[20px] p-[25px_20px_30px] shadow-[0_10px_25px_rgba(0,0,0,0.3)] w-full max-w-[380px] mx-auto">
                   <h1 className="text-center m-0 text-2xl font-extrabold text-white">ПРОГРАММА</h1>
                   <h2 className="text-center mt-[6px] mb-5 text-sm font-normal opacity-90 text-white">понедельник – пятница</h2>
@@ -70,10 +65,10 @@ export default function About() {
                     Физическая культура: <span className="text-[#ffd54f] font-bold">Вторник и Четверг</span>
                   </div>
                 </div>
-                <div className="md:absolute -bottom-40 left-0 right-0 bg-white p-6 rounded-2xl shadow-xl border border-primary/10 z-10 mx-auto max-w-xs text-center mt-8 md:mt-0">
+                <div className="bg-white p-6 rounded-2xl shadow-xl border border-primary/10 mx-auto max-w-xs text-center">
                   <p className="font-display text-primary text-xl font-bold">Наш детский сад расположен в Highvill Astana — одном из самых безопасных и чистых ЖК города.</p>
                 </div>
-              </motion.div>
+              </div>
 
               <motion.div 
                 initial={{ opacity: 0, x: 50 }}
