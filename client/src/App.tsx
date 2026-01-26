@@ -4,6 +4,7 @@ import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { AnimatePresence, motion } from "framer-motion";
+import { ScrollToTop } from "@/components/ScrollToTop";
 
 // Pages
 import Home from "@/pages/Home";
@@ -56,6 +57,7 @@ function App() {
       <TooltipProvider>
         <Toaster />
         <Router />
+        <ScrollToTop />
       </TooltipProvider>
     </QueryClientProvider>
   );
