@@ -32,7 +32,7 @@ export default function About() {
                 initial={{ opacity: 0, x: -50 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
-                className="w-full md:w-1/2 relative sticky top-24"
+                className="w-full md:w-1/2 relative"
               >
                 <div className="card bg-[#b3001b] text-white rounded-[20px] p-[25px_20px_30px] shadow-[0_10px_25px_rgba(0,0,0,0.3)] w-full max-w-[380px] mx-auto">
                   <h1 className="text-center m-0 text-2xl font-extrabold text-white">ПРОГРАММА</h1>
